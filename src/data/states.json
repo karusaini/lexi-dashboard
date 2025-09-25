@@ -1,0 +1,18 @@
+[
+  {
+    "state": "KARNATAKA",
+    "commissions": [
+      "Bangalore 1st & Rural Additional",
+      "Mysore DCDRC",
+      "Hubli DCDRC"
+    ]
+  },
+  {
+    "state": "MAHARASHTRA",
+    "commissions": ["Mumbai Suburban DCDRC", "Pune DCDRC", "Nagpur DCDRC"]
+  },
+  {
+    "state": "DELHI",
+    "commissions": ["Central Delhi DCDRC", "South Delhi DCDRC"]
+  }
+]
