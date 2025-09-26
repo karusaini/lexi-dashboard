@@ -11,10 +11,10 @@ export interface CaseData {
   complainant_advocate: string;
   respondent: string;
   respondent_advocate: string;
-  industry: string; // industry type
+  industry: string;
   judge: string;
-  state: string; // state name
-  commission: string; // commission name
+  state: string;
+  commission: string;
   document_link: string;
-  daily_order: boolean; // daily order flag
+  daily_order: boolean;
 }

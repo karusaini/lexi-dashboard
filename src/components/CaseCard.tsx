@@ -14,7 +14,6 @@ import { Button } from "./ui/button";
 export default function CaseCard({ data }: { data: CaseData }) {
   const [open, setOpen] = useState(false);
 
-  // Function to get badge color based on case stage
   const getStageColor = (stage: string) => {
     switch (stage.toLowerCase()) {
       case "hearing":
@@ -35,7 +34,6 @@ export default function CaseCard({ data }: { data: CaseData }) {
           Case {data.case_number}
         </CardTitle>
 
-        {/* Badges */}
         <div className="flex gap-2 mt-2 md:mt-0">
           <span
             className={`px-2 py-0.5 rounded-full text-xs font-medium ${getStageColor(
@@ -82,7 +80,6 @@ export default function CaseCard({ data }: { data: CaseData }) {
           <span>{data.judge}</span>
         </div>
 
-        {/* View Document */}
         <Dialog open={open} onOpenChange={setOpen}>
           <DialogTrigger asChild>
             <Button

@@ -31,7 +31,6 @@ export default function SearchForm() {
     statesData.find((s: StateData) => s.state === selectedState)?.commissions ||
     [];
 
-  // Dynamic placeholder based on selected search type
   const getPlaceholder = () => {
     switch (searchType) {
       case "case_number":
@@ -53,7 +52,6 @@ export default function SearchForm() {
     }
   };
 
-  // Example note below input
   const getExampleNote = () => {
     switch (searchType) {
       case "case_number":
@@ -138,7 +136,7 @@ export default function SearchForm() {
 
       setResults(filtered);
       setLoading(false);
-    }, 500); // simulate loading
+    }, 500);
   };
   const handleKeyDown = (e: React.KeyboardEvent) => {
     if (e.key === "Enter") {
@@ -157,7 +155,6 @@ export default function SearchForm() {
             </div>
           )}
 
-          {/* Filters */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             <Select onValueChange={setSelectedState}>
               <SelectTrigger className="h-12 rounded-lg border-gray-300 w-full cursor-pointer">
@@ -196,7 +193,6 @@ export default function SearchForm() {
             </div>
           </div>
 
-          {/* Tabs */}
           <div className="overflow-x-auto">
             <Tabs defaultValue="case_number" onValueChange={setSearchType}>
               <TabsList className="grid grid-cols-7 md:grid-cols-7 w-max md:w-full min-w-[600px] md:min-w-0">
@@ -231,7 +227,6 @@ export default function SearchForm() {
             </Tabs>
           </div>
 
-          {/* Search Button */}
           <Button
             onClick={handleSearch}
             disabled={loading}
@@ -242,7 +237,6 @@ export default function SearchForm() {
         </CardContent>
       </Card>
 
-      {/* Results */}
       <ResultsList results={results} />
     </div>
   );
