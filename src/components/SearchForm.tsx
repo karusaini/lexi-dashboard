@@ -147,7 +147,7 @@ export default function SearchForm() {
   };
   return (
     <div className="space-y-8">
-      <Card className="bg-white shadow-md rounded-2xl">
+      <Card className="bg-white  rounded-2xl">
         <CardContent className="p-4 md:p-8 space-y-6">
           {errors.length > 0 && (
             <div className="bg-red-50 border border-red-200 text-red-700 rounded-lg p-3 space-y-1">
@@ -160,7 +160,7 @@ export default function SearchForm() {
           {/* Filters */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
             <Select onValueChange={setSelectedState}>
-              <SelectTrigger className="h-12 rounded-lg border-gray-300 w-full">
+              <SelectTrigger className="h-12 rounded-lg border-gray-300 w-full cursor-pointer">
                 <SelectValue placeholder="Select State" />
               </SelectTrigger>
               <SelectContent>
@@ -173,7 +173,7 @@ export default function SearchForm() {
             </Select>
 
             <Select onValueChange={setSelectedCommission}>
-              <SelectTrigger className="h-12 rounded-lg border-gray-300 w-full">
+              <SelectTrigger className="h-12 rounded-lg border-gray-300 w-full cursor-pointer">
                 <SelectValue placeholder="Select Commission" />
               </SelectTrigger>
               <SelectContent>
@@ -200,17 +200,33 @@ export default function SearchForm() {
           <div className="overflow-x-auto">
             <Tabs defaultValue="case_number" onValueChange={setSearchType}>
               <TabsList className="grid grid-cols-7 md:grid-cols-7 w-max md:w-full min-w-[600px] md:min-w-0">
-                <TabsTrigger value="case_number">Case Number</TabsTrigger>
-                <TabsTrigger value="complainant">Complainant</TabsTrigger>
-                <TabsTrigger value="respondent">Respondent</TabsTrigger>
-                <TabsTrigger value="complainant_advocate">
+                <TabsTrigger className="cursor-pointer" value="case_number">
+                  Case Number
+                </TabsTrigger>
+                <TabsTrigger className="cursor-pointer" value="complainant">
+                  Complainant
+                </TabsTrigger>
+                <TabsTrigger className="cursor-pointer" value="respondent">
+                  Respondent
+                </TabsTrigger>
+                <TabsTrigger
+                  className="cursor-pointer"
+                  value="complainant_advocate"
+                >
                   C. Advocate
                 </TabsTrigger>
-                <TabsTrigger value="respondent_advocate">
+                <TabsTrigger
+                  className="cursor-pointer"
+                  value="respondent_advocate"
+                >
                   R. Advocate
                 </TabsTrigger>
-                <TabsTrigger value="industry">Industry</TabsTrigger>
-                <TabsTrigger value="judge">Judge</TabsTrigger>
+                <TabsTrigger className="cursor-pointer" value="industry">
+                  Industry
+                </TabsTrigger>
+                <TabsTrigger className="cursor-pointer" value="judge">
+                  Judge
+                </TabsTrigger>
               </TabsList>
             </Tabs>
           </div>
@@ -219,7 +235,7 @@ export default function SearchForm() {
           <Button
             onClick={handleSearch}
             disabled={loading}
-            className="h-12 px-6 w-full md:w-auto bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-600 text-white rounded-2xl transition-all duration-200"
+            className="h-12 px-6 w-full md:w-auto bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-600 text-white rounded-2xl transition-all duration-200 cursor-pointer"
           >
             {loading ? "Searching..." : "Search Cases"}
           </Button>

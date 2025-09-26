@@ -29,7 +29,7 @@ export default function CaseCard({ data }: { data: CaseData }) {
   };
 
   return (
-    <Card className="bg-white shadow-md hover:shadow-2xl transition-shadow rounded-2xl">
+    <Card className="bg-white shadow-md hover:shadow-2xl transition-shadow rounded-2xl px-8 sm:px-6">
       <CardHeader className="pb-2 flex flex-col md:flex-row md:justify-between md:items-center">
         <CardTitle className="text-base md:text-lg font-semibold text-gray-900 truncate">
           Case {data.case_number}
@@ -52,7 +52,7 @@ export default function CaseCard({ data }: { data: CaseData }) {
         </div>
       </CardHeader>
 
-      <CardContent className="space-y-2 text-gray-700 text-sm md:text-base">
+      <CardContent className="space-y-2 text-gray-700 text-sm md:text-base p-2 sm:p-8">
         <div className="flex flex-col md:flex-row md:justify-between">
           <span className="font-medium">Filed on:</span>
           <span>{new Date(data.filing_date).toLocaleDateString()}</span>
@@ -87,7 +87,7 @@ export default function CaseCard({ data }: { data: CaseData }) {
           <DialogTrigger asChild>
             <Button
               variant="link"
-              className="text-blue-600 hover:text-blue-700 p-0 mt-2"
+              className="text-blue-600 hover:text-blue-700 p-0 mt-2 cursor-pointer"
             >
               View Document
             </Button>
@@ -100,7 +100,7 @@ export default function CaseCard({ data }: { data: CaseData }) {
               </DialogTitle>
             </DialogHeader>
 
-            <div className="mt-4 text-sm md:text-base text-gray-700 space-y-4 max-h-[60vh] overflow-y-auto">
+            <div className="mt-4 text-sm md:text-base text-gray-700 space-y-4 max-h-[60vh] overflow-y-auto  ">
               <p>
                 <strong>Case Number:</strong> {data.case_number}
               </p>
@@ -133,7 +133,9 @@ export default function CaseCard({ data }: { data: CaseData }) {
             </div>
 
             <DialogClose asChild>
-              <Button className="mt-4 w-full md:w-auto">Close</Button>
+              <Button className="mt-4 w-full md:w-auto cursor-pointer">
+                Close
+              </Button>
             </DialogClose>
           </DialogContent>
         </Dialog>
