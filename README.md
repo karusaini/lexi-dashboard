@@ -70,6 +70,10 @@ Project Structure
   - page.tsx
 
 
+ Live Demo:"https://lexi-dashboard-one.vercel.app"
+
+ GitHub Repository: "https://github.com/karusaini/lexi-dashboard"
+
   Run Locally
 
 Clone the repository:
